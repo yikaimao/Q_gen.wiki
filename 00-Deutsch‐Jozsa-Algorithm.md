@@ -62,3 +62,15 @@ histogram/counts:
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/f45993e6-9497-4beb-97b1-a6ae16516d09)  
 sorted counts:  
 {'0000000': 1024}
+
+# 00_deutsch_jozsa_6
+visualization:  
+![image](https://github.com/yikaimao/QC_gen/assets/23082000/a8dd5ce7-57a2-4e7f-a5d4-690d8378e9d0)  
+operations:  
+{'u': 19, 'measure': 8}
+
+histogram/counts:  
+![image](https://github.com/yikaimao/QC_gen/assets/23082000/b5d4ef0b-bd14-4358-8662-5774c40a5ff1)  
+sorted counts:  
+{'00000000': 1024}
+
