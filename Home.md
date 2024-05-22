@@ -5,6 +5,8 @@ Additionally, state vector data for circuits that contain more than 10 qubits ar
 Download full data at:  
 xxx
 
+Please cite our paper at arXiv: xxx
+
 ## Circuit with histogram/counts:  
 
 The `operations` data is from a low-level circuit decomposed from the original circuit. The low-level circuit contains only the basis gate set, see [decompose()](https://docs.quantum.ibm.com/api/qiskit/qiskit.circuit.QuantumCircuit#decompose).
