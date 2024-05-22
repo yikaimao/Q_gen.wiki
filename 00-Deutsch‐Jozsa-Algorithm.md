@@ -1,4 +1,4 @@
-## 00_deutsch_jozsa_0
+# 00_deutsch_jozsa_0
 visualization:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/0483d1fc-016e-4579-ac7c-981f33d01460)
 
@@ -18,7 +18,7 @@ state vector:
  (-2.651225781177655398e-33+0.000000000000000000e+00j) 
 
 ***
-### 00_deutsch_jozsa_1
+# 00_deutsch_jozsa_1
 visualization:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/3b60f822-77c7-4a76-9860-5feab63d8167)
 
@@ -46,7 +46,7 @@ state vector:
  (1.387778780781445521e-17+1.623407583368078596e-49j)  
 
 ***
-### 00_deutsch_jozsa_2
+# 00_deutsch_jozsa_2
 visualization:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/544d97bf-be48-4c7a-a734-541dad7780a5)  
 
