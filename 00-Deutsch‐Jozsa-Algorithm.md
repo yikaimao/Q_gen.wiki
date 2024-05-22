@@ -74,3 +74,24 @@ histogram/counts:
 sorted counts:  
 {'00000000': 1024}
 
+# 00_deutsch_jozsa_7
+visualization:  
+![image](https://github.com/yikaimao/QC_gen/assets/23082000/c9f7496f-8fda-4920-b938-0e01ccf406ac)  
+operations:  
+{'u': 20, 'measure': 9}
+
+histogram/counts:  
+![image](https://github.com/yikaimao/QC_gen/assets/23082000/3a653fff-5a64-4b05-b5cd-9dd5e68201b9)  
+sorted counts:  
+{'000000000': 1024}
+
+# 00_deutsch_jozsa_8
+visualization:  
+![image](https://github.com/yikaimao/QC_gen/assets/23082000/d3514f33-ad10-4fc5-a636-ac9963879f70)  
+operations:  
+{'u': 22, 'measure': 10}
+
+histogram/counts:  
+![image](https://github.com/yikaimao/QC_gen/assets/23082000/0bbd06bd-3974-4055-9c26-b261b6454ae9)  
+sorted counts:  
+{'0000000000': 1024}
