@@ -12,4 +12,6 @@ The `operations` data is from a low-level circuit decomposed from the original c
 For full data that contain more than 10 qubits go to:  
 xxx
 
-[00 Deutsch‐Jozsa Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/00-Deutsch_Jozsa-Algorithm-(state-vectors))
+[00 Deutsch‐Jozsa Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/00-Deutsch_Jozsa-Algorithm-(state-vectors))  
+[01 Bernstein-Vazirani Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/01-Bernstein_Vazirani-Algorithm-(state-vectors))  
+[02 Simon's Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm-(state-vectors))
