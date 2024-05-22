@@ -1,4 +1,4 @@
-### 00_deutsch_jozsa_0
+## 00_deutsch_jozsa_0
 visualization:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/0483d1fc-016e-4579-ac7c-981f33d01460)
 
