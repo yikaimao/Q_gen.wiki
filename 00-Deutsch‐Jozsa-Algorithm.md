@@ -7,7 +7,6 @@ histogram/counts:
 sorted counts:  
 {'00': 1024}
 
-***
 # 00_deutsch_jozsa_1
 visualization:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/3b60f822-77c7-4a76-9860-5feab63d8167)
@@ -17,7 +16,6 @@ histogram/counts:
 sorted counts:  
 {'000': 1024}
 
-***
 # 00_deutsch_jozsa_2
 visualization:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/544d97bf-be48-4c7a-a734-541dad7780a5)  
@@ -27,7 +25,6 @@ histogram/counts:
 sorted counts:  
 {'0000': 1024}
 
-***
 # 00_deutsch_jozsa_3
 visualization:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/43f998b6-e9d3-45da-a30a-07864d3edfed)  
@@ -37,7 +34,6 @@ histogram/counts:
 sorted counts:  
 {'00000': 1024}
 
-***
 # 00_deutsch_jozsa_0
 visualization:  
 
