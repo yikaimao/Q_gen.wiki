@@ -34,8 +34,11 @@ histogram/counts:
 sorted counts:  
 {'00000': 1024}
 
-# 00_deutsch_jozsa_0
+# 00_deutsch_jozsa_4
 visualization:  
+![image](https://github.com/yikaimao/QC_gen/assets/23082000/5f11d58c-3ebe-45dd-aba7-33ba75a0e889)
 
 histogram/counts:  
-
+![image](https://github.com/yikaimao/QC_gen/assets/23082000/fea0d0bd-47fb-4064-a376-6ed4e5a560fd)  
+sorted counts:  
+{'000000': 1024}
