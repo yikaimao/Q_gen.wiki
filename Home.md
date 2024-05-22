@@ -5,7 +5,7 @@ Additionally, state vector data for circuits that contain more than 10 qubits ar
 Download full data at:  
 xxx
 
-Please cite our paper at arXiv: xxx
+For more detail see our paper at arXiv: xxx
 
 ## Circuit with histogram/counts:  
 
