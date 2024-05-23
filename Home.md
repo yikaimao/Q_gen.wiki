@@ -1,4 +1,4 @@
-# Welcome to the QC_gen wiki!
+# Welcome to the QC_gen circuit dataset!
 
 Due to space limitations, circuits that contain more than 10 classical bits cannot be visualized.  
 Additionally, state vector data for circuits that contain more than 10 qubits are not included (>1024 lines!).  
