@@ -22,6 +22,16 @@ sorted counts:
 
 # 01_bernstein_vazirani_2
 visualization:  
+![image](https://github.com/yikaimao/QC_gen/assets/23082000/45340212-4df7-4449-b1e1-97289294972c)  
+operations:  
+{'u': 10, 'measure': 4, 'id': 2, 'cx': 2}
 
 histogram/counts:  
+![image](https://github.com/yikaimao/QC_gen/assets/23082000/8f091205-7bbd-4ed6-8dc7-3d8164bf8e5c)  
+sorted counts:  
+{'0110': 1024}
 
+# 01_bernstein_vazirani_3  
+visualization:  
+
+histogram/counts:  
