@@ -4,7 +4,7 @@ operations:
 {'u': 6, 'measure': 2, 'cx': 1, 'id': 1}
 
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/76948d5f-4114-436d-9575-e760c201fb40)  
-sorted counts:  
+measurement counts:  
 {'01': 1024}
 
 # 01_bernstein_vazirani_1
@@ -13,7 +13,7 @@ operations:
 {'u': 8, 'measure': 3, 'cx': 2, 'id': 1}
 
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/e95dc585-39ea-41c9-b6d4-1289a1b237b6)  
-sorted counts:  
+measurement counts:  
 {'110': 1024}
 
 # 01_bernstein_vazirani_2
@@ -22,7 +22,7 @@ operations:
 {'u': 10, 'measure': 4, 'id': 2, 'cx': 2}
 
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/8f091205-7bbd-4ed6-8dc7-3d8164bf8e5c)  
-sorted counts:  
+measurement counts:  
 {'0110': 1024}
 
 # 01_bernstein_vazirani_3  
@@ -31,7 +31,7 @@ operations:
 {'u': 12, 'measure': 5, 'cx': 4, 'id': 1}
 
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/229b7cf0-9da2-4d02-88e6-62fa4fc5fab4)  
-sorted counts:  
+measurement counts:  
 {'01111': 1024}
 
 # 01_bernstein_vazirani_4
@@ -40,7 +40,7 @@ operations:
 {'u': 14, 'measure': 6, 'id': 5, 'cx': 1}
 
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/d55a7bf3-bec6-456c-a165-a5060b5cbbe1)  
-sorted counts:  
+measurement counts:  
 {'000010': 1024}
 
 # 01_bernstein_vazirani_5
@@ -49,7 +49,7 @@ operations:
 {'u': 16, 'measure': 7, 'id': 5, 'cx': 2}
 
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/992cf89d-1597-4c26-b82e-c1b97158024f)  
-sorted counts:  
+measurement counts:  
 {'0100100': 1024}
 
 # 01_bernstein_vazirani_6
@@ -58,7 +58,7 @@ operations:
 {'u': 18, 'measure': 8, 'id': 4, 'cx': 4}
 
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/7e476c4d-f511-4558-844b-d7bc7ca95f45)  
-sorted counts:  
+measurement counts:  
 {'00111010': 1024}
 
 # 01_bernstein_vazirani_7
@@ -67,7 +67,7 @@ operations:
 {'u': 20, 'measure': 9, 'id': 5, 'cx': 4}
 
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/d316a339-d5be-4756-bbbb-3b5d242deba6)  
-sorted counts:  
+measurement counts:  
 {'110100001': 1024}
 
 # 01_bernstein_vazirani_8
@@ -76,5 +76,5 @@ operations:
 {'u': 22, 'measure': 10, 'cx': 6, 'id': 4}
 
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/462d01f6-88b0-4d77-9aa3-e7a1ae397d4f)  
-sorted counts:  
+measurement counts:  
 {'1101001011': 1024}
