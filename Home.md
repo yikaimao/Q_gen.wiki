@@ -12,7 +12,8 @@ For more detail see our paper at arXiv: xxx
 The `operations` data is from a low-level circuit decomposed from the original circuit. The low-level circuit contains only the basis gate set, see [decompose()](https://docs.quantum.ibm.com/api/qiskit/qiskit.circuit.QuantumCircuit#decompose).
 
 [00 Deutsch‐Jozsa Algorithm](https://github.com/yikaimao/QC_gen/wiki/00-Deutsch%E2%80%90Jozsa-Algorithm)  
-[01 Bernstein-Vazirani Algorithm](https://github.com/yikaimao/QC_gen/wiki/01-Bernstein_Vazirani-Algorithm)
+[01 Bernstein-Vazirani Algorithm](https://github.com/yikaimao/QC_gen/wiki/01-Bernstein_Vazirani-Algorithm)  
+[02 Simon's Algorithm](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm)
 
 ## State vectors:  
 
