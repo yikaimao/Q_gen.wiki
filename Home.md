@@ -13,7 +13,8 @@ The `operations` data is from a low-level circuit decomposed from the original c
 
 [00 Deutsch‐Jozsa Algorithm](https://github.com/yikaimao/QC_gen/wiki/00-Deutsch%E2%80%90Jozsa-Algorithm)  
 [01 Bernstein-Vazirani Algorithm](https://github.com/yikaimao/QC_gen/wiki/01-Bernstein_Vazirani-Algorithm)  
-[02 Simon's Algorithm](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm)
+[02 Simon's Algorithm](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm)  
+[03 Grover's Algorithm](https://github.com/yikaimao/QC_gen/wiki/03-Grover's-Algorithm)  
 
 ## State vectors:  
 
@@ -21,4 +22,5 @@ Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/st
 
 [00 Deutsch‐Jozsa Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/00-Deutsch_Jozsa-Algorithm-(state-vectors))  
 [01 Bernstein-Vazirani Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/01-Bernstein_Vazirani-Algorithm-(state-vectors))  
-[02 Simon's Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm-(state-vectors))
+[02 Simon's Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm-(state-vectors))  
+[03 Grover's Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/03-Grover's-Algorithm-(state-vectors))
