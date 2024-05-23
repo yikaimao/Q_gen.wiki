@@ -6,7 +6,7 @@ operations:
 
 histogram/counts:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/2a7a46df-740f-41da-8a37-0283a618fda2)  
-sorted counts:  
+measurement counts:  
 {'00': 1024}
 
 # 00_deutsch_jozsa_1
@@ -16,7 +16,7 @@ visualization:
 
 histogram/counts:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/bf1f9ccc-ee5a-4bd6-a5a8-2812f6def058)  
-sorted counts:  
+measurement counts:  
 {'000': 1024}
 
 # 00_deutsch_jozsa_2
@@ -27,7 +27,7 @@ operations:
 
 histogram/counts:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/dae76d8b-d4fd-44c4-b2c7-d75e86c1fae2)  
-sorted counts:  
+measurement counts:  
 {'0000': 1024}
 
 # 00_deutsch_jozsa_3
@@ -38,7 +38,7 @@ operations:
 
 histogram/counts:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/f3cbca63-552e-45c7-ab22-2cabfe8a3d97)  
-sorted counts:  
+measurement counts:  
 {'00000': 1024}
 
 # 00_deutsch_jozsa_4
@@ -49,7 +49,7 @@ operations:
 
 histogram/counts:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/fea0d0bd-47fb-4064-a376-6ed4e5a560fd)  
-sorted counts:  
+measurement counts:  
 {'000000': 1024}
 
 # 00_deutsch_jozsa_5
@@ -60,7 +60,7 @@ operations:
 
 histogram/counts:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/f45993e6-9497-4beb-97b1-a6ae16516d09)  
-sorted counts:  
+measurement counts:  
 {'0000000': 1024}
 
 # 00_deutsch_jozsa_6
@@ -71,7 +71,7 @@ operations:
 
 histogram/counts:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/b5d4ef0b-bd14-4358-8662-5774c40a5ff1)  
-sorted counts:  
+measurement counts:  
 {'00000000': 1024}
 
 # 00_deutsch_jozsa_7
@@ -82,7 +82,7 @@ operations:
 
 histogram/counts:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/3a653fff-5a64-4b05-b5cd-9dd5e68201b9)  
-sorted counts:  
+measurement counts:  
 {'000000000': 1024}
 
 # 00_deutsch_jozsa_8
@@ -93,5 +93,5 @@ operations:
 
 histogram/counts:  
 ![image](https://github.com/yikaimao/QC_gen/assets/23082000/0bbd06bd-3974-4055-9c26-b261b6454ae9)  
-sorted counts:  
+measurement counts:  
 {'0000000000': 1024}
