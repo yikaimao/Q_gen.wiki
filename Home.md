@@ -1,11 +1,11 @@
-# Welcome to the Q-gen circuit dataset!
+# Welcome to the Q-gen quantum circuit dataset!
 
 Due to space limitations, circuits that contain more than 10 classical bits cannot be visualized.  
 Additionally, state vector data for circuits that contain more than 10 qubits are not included (>1024 lines!).  
 Download full data at:  
 xxx
 
-For more detail see our paper at arXiv: xxx
+Please cite our paper at arXiv: xxx
 
 ## Circuit with histogram/counts:  
 
