@@ -17,8 +17,8 @@ The `operations` data is from a low-level circuit decomposed from the original c
 [02 Simon's Algorithm](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm)  
 
 [06 Grover's Algorithm](https://github.com/yikaimao/QC_gen/wiki/06-Grover's-Algorithm)  
-
-[11 Quantum Teleportation](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation)
+[07 Quantum Counting](https://github.com/yikaimao/Q_gen/wiki/07-Quantum-Counting)
+[11 Quantum Teleportation](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation)  
 
 ## State vectors:  
 
