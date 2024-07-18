@@ -17,7 +17,7 @@ The `operations` data is from a low-level circuit decomposed from the original c
 
 [06 Grover's Algorithm](https://github.com/yikaimao/QC_gen/wiki/06-Grover's-Algorithm)  
 [07 Quantum Counting](https://github.com/yikaimao/Q_gen/wiki/07-Quantum-Counting)  
-[08 Quantum Walk](https://github.com/yikaimao/Q_gen/wiki/08-Quantum-Walk)
+[08 Quantum Walk](https://github.com/yikaimao/Q_gen/wiki/08-Quantum-Walk)  
 
 [11 Quantum Teleportation](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation)  
 
@@ -31,5 +31,6 @@ Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/st
 
 [06 Grover's Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/06-Grover's-Algorithm-(state-vectors))  
 [07 Quantum Counting (state vectors)](https://github.com/yikaimao/Q_gen/wiki/07-Quantum-Counting-(state-vectors))  
+[08 Quantum Walk (state vectors)](https://github.com/yikaimao/Q_gen/wiki/08-Quantum-Walk-(state-vector))  
 
 [11 Quantum Teleportation (state vectors)](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation-(state-vectors))
