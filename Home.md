@@ -18,6 +18,8 @@ The `operations` data is from a low-level circuit decomposed from the original c
 
 [06 Grover's Algorithm](https://github.com/yikaimao/QC_gen/wiki/06-Grover's-Algorithm)  
 
+[11 Quantum Teleportation](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation)
+
 ## State vectors:  
 
 Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html#:~:text=%22-,statevector,-%22%3A%20A%20dense) simulator.
