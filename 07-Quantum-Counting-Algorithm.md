@@ -1,13 +1,13 @@
-# 07_quantum_counting_0
-![image](https://github.com/user-attachments/assets/d5e7e44c-6902-4d94-a7a9-7baf04f36fa7)  
+# 11_quantum_teleportation_0
+![image](https://github.com/user-attachments/assets/dd0f5ee8-2f49-4db6-87fe-b05dab85eb2f)  
 operations:  
-{'u': 200, 'cx': 125, 'measure': 2}
+{'u': 16, 'cx': 8, 'reset': 2, 'measure': 2}
 
-![image](https://github.com/user-attachments/assets/642fa1f4-43bc-4bad-919e-ee40ae8cabd7)  
+![image](https://github.com/user-attachments/assets/81ab157e-ea24-4ac0-8e2b-8b5de3f33b7e)  
 measurement counts:  
-{'01': 391, '00': 61, '10': 200, '11': 372}
+{'00': 1024}
 
-# 07_quantum_counting_1
+# 11_quantum_teleportation_1
 ![image](https://github.com/user-attachments/assets/c5049090-cc4b-4292-9eb6-782cdaf8b220)  
 operations:  
 {'u': 24, 'cx': 12, 'reset': 3, 'measure': 3}
@@ -16,7 +16,7 @@ operations:
 measurement counts:  
 {'000': 1024}
 
-# 07_quantum_counting_2
+# 11_quantum_teleportation_2
 ![image](https://github.com/user-attachments/assets/11c31d8f-e465-4caa-886e-55a51188c597)  
 operations:  
 {'u': 32, 'cx': 16, 'reset': 4, 'measure': 4}
@@ -25,7 +25,7 @@ operations:
 measurement counts:  
 {'0000': 1024}
 
-# 07_quantum_counting_3
+# 11_quantum_teleportation_3
 ![image](https://github.com/user-attachments/assets/b46beb1a-f209-4748-90b9-a2772ebd34d0)  
 operations:  
 {'u': 40, 'cx': 20, 'reset': 5, 'measure': 5}
@@ -34,7 +34,7 @@ operations:
 measurement counts:  
 {'00000': 1024}
 
-# 07_quantum_counting_4
+# 11_quantum_teleportation_4
 ![image](https://github.com/user-attachments/assets/95980756-3d96-4e42-9c20-0a66bab27f63)  
 operations:  
 {'u': 48, 'cx': 24, 'reset': 6, 'measure': 6}
@@ -43,7 +43,7 @@ operations:
 measurement counts:  
 {'000000': 1024}
 
-# 07_quantum_counting_5
+# 11_quantum_teleportation_5
 ![image](https://github.com/user-attachments/assets/e7b9fc3d-4400-43d1-b54d-78caa5c6663f)  
 operations:  
 {'u': 56, 'cx': 28, 'reset': 7, 'measure': 7}
@@ -52,7 +52,7 @@ operations:
 measurement counts:  
 {'0000000': 1024}
 
-# 07_quantum_counting_6
+# 11_quantum_teleportation_6
 ![image](https://github.com/user-attachments/assets/c11bb7d4-bc93-4b2a-a4f5-330c1d292d65)  
 operations:  
 {'u': 64, 'cx': 32, 'reset': 8, 'measure': 8}
@@ -61,7 +61,7 @@ operations:
 measurement counts:  
 {'00000000': 1024}
 
-# 07_quantum_counting_7
+# 11_quantum_teleportation_7
 ![image](https://github.com/user-attachments/assets/66f010d0-55c7-48a1-bb1a-55d67f5a07d1)  
 operations:  
 {'u': 72, 'cx': 36, 'reset': 9, 'measure': 9}
@@ -70,7 +70,7 @@ operations:
 measurement counts:  
 {'000000000': 1024}
 
-# 07_quantum_counting_8
+# 11_quantum_teleportation_8
 ![image](https://github.com/user-attachments/assets/1d9b5b81-4e1a-4d9c-a34c-75c5f111e00d)  
 operations:  
 {'u': 80, 'cx': 40, 'reset': 10, 'measure': 10}
