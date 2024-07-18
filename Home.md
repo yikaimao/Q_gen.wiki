@@ -29,7 +29,7 @@ Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/st
 [01 Bernstein-Vazirani Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/01-Bernstein_Vazirani-Algorithm-(state-vectors))  
 [02 Simon's Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm-(state-vectors))  
 
-[06 Grover's Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/06-Grover's-Algorithm-(state-vectors))
+[06 Grover's Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/06-Grover's-Algorithm-(state-vectors))  
 [07 Quantum Counting (state vectors)](https://github.com/yikaimao/Q_gen/wiki/07-Quantum-Counting-(state-vectors))  
 
 [11 Quantum Teleportation (state vectors)](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation-(state-vectors))
