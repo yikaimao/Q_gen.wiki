@@ -25,7 +25,7 @@ The `operations` data is from a low-level circuit decomposed from the original c
 [11 Quantum Teleportation](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation)  
 [12 Quantum Approximate Optimization Algorithm](https://github.com/yikaimao/Q_gen/wiki/12-Quantum-Approximate-Optimization-Algorithm)  
 [13 Variational Quantum Eigensolver](https://github.com/yikaimao/Q_gen/wiki/13-Variational-Quantum-Eigensolver)  
-
+[14 Variational Quantum Classifier](https://github.com/yikaimao/Q_gen/wiki/14-Variational-Quantum-Classifier)
 
 ## State vectors:  
 
