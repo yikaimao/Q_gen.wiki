@@ -7,7 +7,7 @@ xxx
 
 Please cite our paper at arXiv: xxx
 
-## Circuit with histogram/counts:  
+## Circuit with histogram/counts
 
 The `operations` data is from a low-level circuit decomposed from the original circuit. The low-level circuit contains only the basis gate set, see [decompose()](https://docs.quantum.ibm.com/api/qiskit/qiskit.circuit.QuantumCircuit#decompose).
 
@@ -27,7 +27,7 @@ The `operations` data is from a low-level circuit decomposed from the original c
 [13 Variational Quantum Eigensolver](https://github.com/yikaimao/Q_gen/wiki/13-Variational-Quantum-Eigensolver)  
 [14 Variational Quantum Classifier](https://github.com/yikaimao/Q_gen/wiki/14-Variational-Quantum-Classifier)  
 
-## State vectors:  
+## State vectors
 
 Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html#:~:text=%22-,statevector,-%22%3A%20A%20dense) simulator.
 
