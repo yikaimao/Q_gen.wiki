@@ -16,6 +16,7 @@ The `operations` data is from a low-level circuit decomposed from the original c
 [02 Simon's Algorithm](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm)  
 [03 Quantum Fourier Transform](https://github.com/yikaimao/Q_gen/wiki/03-Quantum-Fourier-Transform)  
 [04 Quantum Phase Estimation](https://github.com/yikaimao/Q_gen/wiki/04-Quantum-Phase-Estimation)  
+[05 Shor's Algorithm](https://github.com/yikaimao/Q_gen/wiki/05-Shor's-Algorithm)
 
 [06 Grover's Algorithm](https://github.com/yikaimao/QC_gen/wiki/06-Grover's-Algorithm)  
 [07 Quantum Counting](https://github.com/yikaimao/Q_gen/wiki/07-Quantum-Counting)  
