@@ -20,8 +20,8 @@ The `operations` data is from a low-level circuit decomposed from the original c
 [06 Grover's Algorithm](https://github.com/yikaimao/QC_gen/wiki/06-Grover's-Algorithm)  
 [07 Quantum Counting](https://github.com/yikaimao/Q_gen/wiki/07-Quantum-Counting)  
 [08 Quantum Walk](https://github.com/yikaimao/Q_gen/wiki/08-Quantum-Walk)  
-[09 Quantum Key Distribution](https://github.com/yikaimao/Q_gen/wiki/09-Quantum-Key-Distribution)
-
+[09 Quantum Key Distribution](https://github.com/yikaimao/Q_gen/wiki/09-Quantum-Key-Distribution)  
+[10 Superdense Coding](https://github.com/yikaimao/Q_gen/wiki/10-Superdense-Coding)
 [11 Quantum Teleportation](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation)  
 
 ## State vectors:  
