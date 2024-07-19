@@ -1,14 +1,16 @@
+(the `latex` package is not happy with extremely long circuit visualizations so the style is changed to `matplotlib` here)
+
 # 04_qpe_0
-![image](https://github.com/user-attachments/assets/d17ad577-1544-401e-a465-ba9340439201)  
+![image](https://github.com/user-attachments/assets/4d93704d-8abd-4903-9931-2cb220b434a6)  
 operations:  
 {'u': 17, 'cx': 11, 'measure': 2}
 
-![image](https://github.com/user-attachments/assets/d4686bf8-3cce-4185-a5b6-73582a1685e1)  
+![image](https://github.com/user-attachments/assets/5d0fae1b-c18a-4b24-b15b-697802b04874)  
 measurement counts:  
 {'11': 65, '00': 460, '10': 73, '01': 426}
 
 # 04_qpe_1
-![image](https://github.com/user-attachments/assets/a80c3e20-7d54-42b1-904e-e41a6c031a6e)  
+![image](https://github.com/user-attachments/assets/d7890b58-fd3b-4955-b296-96ecbdbe0b3d)  
 operations:  
 {'u': 37, 'cx': 23, 'measure': 3}
 
@@ -17,7 +19,7 @@ measurement counts:
 {'001': 1024}
 
 # 04_qpe_2
-![image](https://github.com/user-attachments/assets/6eb26386-1955-4144-8c54-3bc0471aaa72)  
+![image](https://github.com/user-attachments/assets/9e21fd55-4be6-4e49-9b1e-ecd077f82f53)  
 operations:  
 {'u': 72, 'cx': 48, 'measure': 4}
 
@@ -26,7 +28,7 @@ measurement counts:
 {'0010': 1024}
 
 # 04_qpe_3
-![image](https://github.com/user-attachments/assets/2f50dbdb-04f5-477b-8c08-3393cfad8805)  
+![image](https://github.com/user-attachments/assets/e865a30a-d2ca-468c-9a38-75882a08b6b5)  
 operations:  
 {'u': 134, 'cx': 88, 'measure': 5}
 
@@ -35,18 +37,22 @@ measurement counts:
 {'00100': 1024}
 
 # 04_qpe_4
-![image](https://github.com/user-attachments/assets/a0a569fe-e4b5-4a3d-924b-4e734e27b716)
+![image](https://github.com/user-attachments/assets/fc9c67cf-b143-4d26-b4ba-68b2ec423a09)  
 operations:  
 {'u': 247, 'cx': 165, 'measure': 6}
 
-![image](https://github.com/user-attachments/assets/08ed973e-99dd-41cc-863f-cf71f0da305b)
+![image](https://github.com/user-attachments/assets/08ed973e-99dd-41cc-863f-cf71f0da305b)  
 measurement counts:  
 {'001000': 1024}
 
 # 04_qpe_5
+![image](https://github.com/user-attachments/assets/03e8b350-1cbf-4654-af72-8c1410149bee)  
+operations:  
+{'u': 459, 'cx': 305, 'measure': 7}
 
-
-
+![image](https://github.com/user-attachments/assets/abad2a21-4110-4661-a105-9f5a07f30c3f)  
+measurement counts:  
+{'0010000': 1024}
 
 # 04_qpe_6
 # 04_qpe_7
