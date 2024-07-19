@@ -35,11 +35,19 @@ measurement counts:
 {'00100': 1024}
 
 # 04_qpe_4
+![image](https://github.com/user-attachments/assets/a0a569fe-e4b5-4a3d-924b-4e734e27b716)
+operations:  
+{'u': 247, 'cx': 165, 'measure': 6}
 
-
-
+![image](https://github.com/user-attachments/assets/08ed973e-99dd-41cc-863f-cf71f0da305b)
+measurement counts:  
+{'001000': 1024}
 
 # 04_qpe_5
+
+
+
+
 # 04_qpe_6
 # 04_qpe_7
 # 04_qpe_8
