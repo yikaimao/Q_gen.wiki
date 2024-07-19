@@ -24,6 +24,7 @@ The `operations` data is from a low-level circuit decomposed from the original c
 [10 Superdense Coding](https://github.com/yikaimao/Q_gen/wiki/10-Superdense-Coding)  
 [11 Quantum Teleportation](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation)  
 [12 Quantum Approximate Optimization Algorithm](https://github.com/yikaimao/Q_gen/wiki/12-Quantum-Approximate-Optimization-Algorithm)  
+[13 Variational Quantum Eigensolver](https://github.com/yikaimao/Q_gen/wiki/13-Variational-Quantum-Eigensolver)  
 
 
 ## State vectors:  
