@@ -1,4 +1,4 @@
-(the `latex` package is not happy with extremely long circuit visualizations so the style is changed to `matplotlib` here)
+*the `latex` package is not happy with extremely long circuit visualizations so the style is changed to `matplotlib` here
 
 # 04_qpe_0
 ![image](https://github.com/user-attachments/assets/4d93704d-8abd-4903-9931-2cb220b434a6)  
@@ -55,5 +55,28 @@ measurement counts:
 {'0010000': 1024}
 
 # 04_qpe_6
+![image](https://github.com/user-attachments/assets/7bc9ff18-559e-452d-9495-44f587017806)  
+operations:  
+{'u': 866, 'cx': 578, 'measure': 8}
+
+![image](https://github.com/user-attachments/assets/b42658f3-4aa4-451d-964f-eab99d829c9d)  
+measurement counts:  
+{'00100000': 1024}
+
 # 04_qpe_7
+![image](https://github.com/user-attachments/assets/5fb54ad3-f04e-4b09-88ae-9a10a0ba9951)  
+operations:  
+{'u': 1660, 'cx': 1106, 'measure': 9}
+
+![image](https://github.com/user-attachments/assets/2d184eb4-bd7b-4228-81b6-71553184444c)  
+measurement counts:  
+{'001000000': 1024}
+
 # 04_qpe_8
+*visualization skipped, image too large (2228x97774 pixels)  
+operations:  
+{'u': 3225, 'cx': 2151, 'measure': 10}
+
+![image](https://github.com/user-attachments/assets/3793a26f-0e14-43f6-9ee6-7ba6b427dcbf)  
+measurement counts:  
+{'0010000000': 1024}
