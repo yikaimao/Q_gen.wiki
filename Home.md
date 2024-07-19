@@ -45,3 +45,4 @@ Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/st
 [11 Quantum Teleportation (state vectors)](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation-(state-vectors))  
 [12 Quantum Approximate Optimization Algorithm (state vectors)](https://github.com/yikaimao/Q_gen/wiki/12-Quantum-Approximate-Optimization-Algorithm-(state-vectors))  
 [13 Variational Quantum Eigensolver (state vectors)](https://github.com/yikaimao/Q_gen/wiki/13-Variational-Quantum-Eigensolver-(state-vectors))  
+[14 Variational Quantum Classifier (state vector)](https://github.com/yikaimao/Q_gen/wiki/14-Variational-Quantum-Classifier-(state-vector))  
