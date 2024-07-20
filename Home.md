@@ -11,13 +11,13 @@ xxx
 
 The `operations` data is from a low-level circuit decomposed from the original circuit. The low-level circuit contains only the basis gate set, see [decompose()](https://docs.quantum.ibm.com/api/qiskit/qiskit.circuit.QuantumCircuit#decompose).
 
-[00 Deutsch‐Jozsa Algorithm](https://github.com/yikaimao/QC_gen/wiki/00-Deutsch%E2%80%90Jozsa-Algorithm)  
-[01 Bernstein-Vazirani Algorithm](https://github.com/yikaimao/QC_gen/wiki/01-Bernstein_Vazirani-Algorithm)  
-[02 Simon's Algorithm](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm)  
+[00 Deutsch‐Jozsa Algorithm](https://github.com/yikaimao/Q_gen/wiki/00-Deutsch%E2%80%90Jozsa-Algorithm)  
+[01 Bernstein-Vazirani Algorithm](https://github.com/yikaimao/Q_gen/wiki/01-Bernstein_Vazirani-Algorithm)  
+[02 Simon's Algorithm](https://github.com/yikaimao/Q_gen/wiki/02-Simon's-Algorithm)  
 [03 Quantum Fourier Transform](https://github.com/yikaimao/Q_gen/wiki/03-Quantum-Fourier-Transform)  
 [04 Quantum Phase Estimation](https://github.com/yikaimao/Q_gen/wiki/04-Quantum-Phase-Estimation)  
 [05 Shor's Algorithm](https://github.com/yikaimao/Q_gen/wiki/05-Shor's-Algorithm)  
-[06 Grover's Algorithm](https://github.com/yikaimao/QC_gen/wiki/06-Grover's-Algorithm)  
+[06 Grover's Algorithm](https://github.com/yikaimao/Q_gen/wiki/06-Grover's-Algorithm)  
 [07 Quantum Counting](https://github.com/yikaimao/Q_gen/wiki/07-Quantum-Counting)  
 [08 Quantum Walk](https://github.com/yikaimao/Q_gen/wiki/08-Quantum-Walk)  
 [09 Quantum Key Distribution](https://github.com/yikaimao/Q_gen/wiki/09-Quantum-Key-Distribution)  
@@ -31,13 +31,13 @@ The `operations` data is from a low-level circuit decomposed from the original c
 
 Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/stubs/qiskit_aer.AerSimulator.html#:~:text=%22-,statevector,-%22%3A%20A%20dense) simulator.
 
-[00 Deutsch‐Jozsa Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/00-Deutsch_Jozsa-Algorithm-(state-vectors))  
-[01 Bernstein-Vazirani Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/01-Bernstein_Vazirani-Algorithm-(state-vectors))  
-[02 Simon's Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/02-Simon's-Algorithm-(state-vectors))  
+[00 Deutsch‐Jozsa Algorithm (state vectors)](https://github.com/yikaimao/Q_gen/wiki/00-Deutsch_Jozsa-Algorithm-(state-vectors))  
+[01 Bernstein-Vazirani Algorithm (state vectors)](https://github.com/yikaimao/Q_gen/wiki/01-Bernstein_Vazirani-Algorithm-(state-vectors))  
+[02 Simon's Algorithm (state vectors)](https://github.com/yikaimao/Q_gen/wiki/02-Simon's-Algorithm-(state-vectors))  
 [03 Quantum Fourier Transform (state vectors)](https://github.com/yikaimao/Q_gen/wiki/03-Quantum-Fourier-Transform-(state-vector))  
 [04 Quantum Phase Estimation (state vectors)](https://github.com/yikaimao/Q_gen/wiki/04-Quantum-Phase-Estimation-(state-vectors))  
 [05 Shor's Algorithm (state vector)](https://github.com/yikaimao/Q_gen/wiki/05-Shor's-Algorithm-(state-vector))  
-[06 Grover's Algorithm (state vectors)](https://github.com/yikaimao/QC_gen/wiki/06-Grover's-Algorithm-(state-vectors))  
+[06 Grover's Algorithm (state vectors)](https://github.com/yikaimao/Q_gen/wiki/06-Grover's-Algorithm-(state-vectors))  
 [07 Quantum Counting (state vectors)](https://github.com/yikaimao/Q_gen/wiki/07-Quantum-Counting-(state-vectors))  
 [08 Quantum Walk (state vectors)](https://github.com/yikaimao/Q_gen/wiki/08-Quantum-Walk-(state-vector))  
 [09 Quantum Key Distribution (state vector)](https://github.com/yikaimao/Q_gen/wiki/09-Quantum-Key-Distribution-(state-vector))  
