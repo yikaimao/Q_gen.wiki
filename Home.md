@@ -36,13 +36,15 @@ Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/st
 [02 Simon's Algorithm (state vectors)](https://github.com/yikaimao/Q_gen/wiki/02-Simon's-Algorithm-(state-vectors))  
 [03 Quantum Fourier Transform (state vectors)](https://github.com/yikaimao/Q_gen/wiki/03-Quantum-Fourier-Transform-(state-vector))  
 [04 Quantum Phase Estimation (state vectors)](https://github.com/yikaimao/Q_gen/wiki/04-Quantum-Phase-Estimation-(state-vectors))  
-[05 Shor's Algorithm (state vector)](https://github.com/yikaimao/Q_gen/wiki/05-Shor's-Algorithm-(state-vector))  
+[05 Shor's Algorithm (state vector)*](https://github.com/yikaimao/Q_gen/wiki/05-Shor's-Algorithm-(state-vector))  
 [06 Grover's Algorithm (state vectors)](https://github.com/yikaimao/Q_gen/wiki/06-Grover's-Algorithm-(state-vectors))  
 [07 Quantum Counting (state vectors)](https://github.com/yikaimao/Q_gen/wiki/07-Quantum-Counting-(state-vectors))  
-[08 Quantum Walk (state vectors)](https://github.com/yikaimao/Q_gen/wiki/08-Quantum-Walk-(state-vector))  
+[08 Quantum Walk (state vectors)*](https://github.com/yikaimao/Q_gen/wiki/08-Quantum-Walk-(state-vector))  
 [09 Quantum Key Distribution (state vector)](https://github.com/yikaimao/Q_gen/wiki/09-Quantum-Key-Distribution-(state-vector))  
 [10 Superdense Coding (state vectors)](https://github.com/yikaimao/Q_gen/wiki/10-Superdense-Coding-(state-vectors))  
 [11 Quantum Teleportation (state vectors)](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation-(state-vectors))  
 [12 Quantum Approximate Optimization Algorithm (state vectors)](https://github.com/yikaimao/Q_gen/wiki/12-Quantum-Approximate-Optimization-Algorithm-(state-vectors))  
 [13 Variational Quantum Eigensolver (state vectors)](https://github.com/yikaimao/Q_gen/wiki/13-Variational-Quantum-Eigensolver-(state-vectors))  
 [14 Variational Quantum Classifier (state vector)](https://github.com/yikaimao/Q_gen/wiki/14-Variational-Quantum-Classifier-(state-vector))  
+
+* not listed here due to too many qubits.
