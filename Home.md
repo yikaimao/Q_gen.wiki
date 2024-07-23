@@ -47,4 +47,4 @@ Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/st
 [13 Variational Quantum Eigensolver (state vectors)](https://github.com/yikaimao/Q_gen/wiki/13-Variational-Quantum-Eigensolver-(state-vectors))  
 [14 Variational Quantum Classifier (state vector)](https://github.com/yikaimao/Q_gen/wiki/14-Variational-Quantum-Classifier-(state-vector))  
 
-* not listed here due to too many qubits.
+\* not listed here due to too many qubits.
