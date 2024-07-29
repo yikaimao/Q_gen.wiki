@@ -1,11 +1,11 @@
 # Welcome to the Q-gen quantum circuit dataset!
 
-Please cite our paper at arXiv: xxx
+Please cite our paper at arXiv: [Q-gen: A Parameterized Quantum Circuit Generator](https://arxiv.org/abs/2407.18697)
 
 This Wiki provides an overview of the simple circuits inside the Q-gen quantum circuit dataset. Due to space limitations, circuits that contain more than 10 classical bits cannot be visualized. Additionally, state vector data for circuits that contain more than 10 qubits are not included here (>1024 lines!). The sample code used to generate the Wiki pages is available [here](https://github.com/yikaimao/Q_gen/blob/main/dataset/wiki_gen.ipynb).
 
 The full dataset is available at:  
-xxx
+[Q-gen Quantum Circuit Dataset](https://www.kaggle.com/datasets/ykmaoykmao/q-gen-quantum-circuit-dataset)
 
 ## Circuit with histogram/counts
 
