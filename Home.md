@@ -48,3 +48,23 @@ Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/st
 [14 Variational Quantum Classifier (state vector)](https://github.com/yikaimao/Q_gen/wiki/14-Variational-Quantum-Classifier-(state-vector))  
 
 \* not listed here due to too many qubits.
+
+## Real measurement outputs from IBM quantum processors
+
+Measurement count plots and OPENQASM transpilations from 3 IBM quantum processors: ibm_kyiv, ibm_sherbrooke, and ibm_brisbane. For more information, see [IBM Quantum](https://quantum.ibm.com/).
+
+[00 Deutsch‐Jozsa Algorithm (real hardware)](xxx)  
+[01 Bernstein-Vazirani Algorithm (real hardware)](xxx)  
+[02 Simon's Algorithm (real hardware)](xxx)  
+[03 Quantum Fourier Transform (real hardware)](xxx)  
+[04 Quantum Phase Estimation (real hardware)](xxx)  
+[05 Shor's Algorithm (real hardware)](xxx)  
+[06 Grover's Algorithm (real hardware)](xxx)  
+[07 Quantum Counting (real hardware)](xxx)  
+[08 Quantum Walk (real hardware)](xxx)  
+[09 Quantum Key Distribution (real hardware)](xxx)  
+[10 Superdense Coding (real hardware)](xxx)  
+[11 Quantum Teleportation (real hardware)](xxx)  
+[12 Quantum Approximate Optimization Algorithm (real hardware)](xxx)  
+[13 Variational Quantum Eigensolver (real hardware)](xxx)  
+[14 Variational Quantum Classifier (real hardware)](xxx)  
