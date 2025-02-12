@@ -53,7 +53,7 @@ Results from the Qiskit Aer [statevector](https://qiskit.github.io/qiskit-aer/st
 
 Measurement count plots and OPENQASM transpilations from 3 IBM quantum processors: ibm_kyiv, ibm_sherbrooke, and ibm_brisbane. For more information, see [IBM Quantum](https://quantum.ibm.com/).
 
-[00 Deutsch‐Jozsa Algorithm (real hardware)](xxx)  
+[00 Deutsch‐Jozsa Algorithm (real hardware)](https://github.com/yikaimao/Q_gen/wiki/00-Deutsch%E2%80%90Jozsa-Algorithm-(real-hardware))  
 [01 Bernstein-Vazirani Algorithm (real hardware)](xxx)  
 [02 Simon's Algorithm (real hardware)](xxx)  
 [03 Quantum Fourier Transform (real hardware)](xxx)  
