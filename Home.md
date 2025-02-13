@@ -56,7 +56,7 @@ Measurement count plots and OPENQASM transpilations from 3 IBM quantum processor
 [00 Deutsch‐Jozsa Algorithm (real hardware)](https://github.com/yikaimao/Q_gen/wiki/00-Deutsch%E2%80%90Jozsa-Algorithm-(real-hardware))  
 [01 Bernstein-Vazirani Algorithm (real hardware)](https://github.com/yikaimao/Q_gen/wiki/01-Bernstein%E2%80%90Vazirani-Algorithm-(real-hardware))  
 [02 Simon's Algorithm (real hardware)](https://github.com/yikaimao/Q_gen/wiki/02-Simon's-Algorithm-(real-hardware))  
-[03 Quantum Fourier Transform (real hardware)](xxx)  
+[03 Quantum Fourier Transform (real hardware)](https://github.com/yikaimao/Q_gen/wiki/03-Quantum-Fourier-Transform-(real-hardware))  
 [04 Quantum Phase Estimation (real hardware)](xxx)  
 [05 Shor's Algorithm (real hardware)](xxx)  
 [06 Grover's Algorithm (real hardware)](xxx)  
