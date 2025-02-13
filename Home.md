@@ -65,6 +65,6 @@ Measurement count plots and OPENQASM transpilations from 3 IBM quantum processor
 [09 Quantum Key Distribution (real hardware)](https://github.com/yikaimao/Q_gen/wiki/09-Quantum-Key-Distribution-(real-hardware))  
 [10 Superdense Coding (real hardware)](https://github.com/yikaimao/Q_gen/wiki/10-Superdense-Coding-(real-hardware))  
 [11 Quantum Teleportation (real hardware)](https://github.com/yikaimao/Q_gen/wiki/11-Quantum-Teleportation-(real-hardware))  
-[12 Quantum Approximate Optimization Algorithm (real hardware)](xxx)  
+[12 Quantum Approximate Optimization Algorithm (real hardware)](https://github.com/yikaimao/Q_gen/wiki/12-Quantum-Approximate-Optimization-Algorithm-(real-hardware))  
 [13 Variational Quantum Eigensolver (real hardware)](xxx)  
 [14 Variational Quantum Classifier (real hardware)](xxx)  
