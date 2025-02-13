@@ -61,7 +61,7 @@ Measurement count plots and OPENQASM transpilations from 3 IBM quantum processor
 [05 Shor's Algorithm (real hardware)](https://github.com/yikaimao/Q_gen/wiki/05-Shor's-Algorithm-(real-hardware))  
 [06 Grover's Algorithm (real hardware)](https://github.com/yikaimao/Q_gen/wiki/06-Grover's-Algorithm-(real-hardware))  
 [07 Quantum Counting (real hardware)](https://github.com/yikaimao/Q_gen/wiki/07-Quantum-Counting-(real-hardware))  
-[08 Quantum Walk (real hardware)](xxx)  
+[08 Quantum Walk (real hardware)](https://github.com/yikaimao/Q_gen/wiki/08-Quantum-Walk-(real-hardware))  
 [09 Quantum Key Distribution (real hardware)](xxx)  
 [10 Superdense Coding (real hardware)](xxx)  
 [11 Quantum Teleportation (real hardware)](xxx)  
